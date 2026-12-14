@@ -1,0 +1,18 @@
+manifest:
+  version: "1.2"
+  projects:
+    - name: zephyr
+      url: https://github.com/zephyrproject-rtos/zephyr
+      revision: 41d10b59730406bbab4ca9f1fbbe9e96aafb4966
+      import:
+        name-allowlist:
+          - hal_espressif
+          - littlefs
+          - mbedtls
+          - mcuboot
+          - picolibc
+          - tf-psa-crypto
+          - tf-psa-crypto-drivers
+          - zcbor
+  self:
+    path: app
