@@ -1,0 +1,42 @@
+# Build outputs and local diagnostics
+/build*/
+/validation/
+*.bin
+*.elf
+*.map
+*.o
+*.a
+*.exe
+*.log
+*.zip
+
+# Generated ESP-IDF configuration and downloaded dependencies
+/sdkconfig
+/sdkconfig.old
+/managed_components/
+/.espressif/
+
+# Python and local tool configuration
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+/.west/
+/.vscode/
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+
+# Credentials, private backups and editor files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+/private-backups/
+*.bak
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
