@@ -1,0 +1,14 @@
+menu "S3 Web Monitor"
+    config MONITOR_AP_PREFIX
+        string "Wi-Fi hotspot name prefix (up to 26 ASCII characters)"
+        default "S3-Monitor"
+
+    config MONITOR_AP_PASSWORD
+        string "Wi-Fi hotspot password (8 to 63 ASCII characters)"
+        default "esp32s3lab"
+
+    config MONITOR_AP_CHANNEL
+        int "Wi-Fi hotspot channel"
+        range 1 13
+        default 6
+endmenu
